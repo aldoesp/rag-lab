@@ -18,7 +18,7 @@
     "@google/genai": "latest",
     "@langchain/core": "latest",
     "@langchain/textsplitters": "latest",
-    "@supabase/supabase-js": "latest",
+    "@supabase/supabase-js": "^2.110.8",
     "cors": "latest",
     "dotenv": "latest",
     "express": "latest",
